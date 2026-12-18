@@ -1,0 +1,17 @@
+{
+  "name": "sal-product-demo-tailored-story",
+  "displayName": "Delivering Outcome-Focused Product Demos Instead of Feature Tours (Trình diễn sản phẩm tập trung kết quả thay vì giới thiệu tính năng rời rạc)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-product-demo-tailored-story",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Delivering Outcome-Focused Product Demos Instead of Feature Tours | Trình diễn sản phẩm tập trung kết quả thay vì giới thiệu tính năng rời rạc - Cấu trúc buổi demo sản phẩm B2B xoay",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-product-demo-tailored-story (Trình diễn sản phẩm tập trung kết quả thay vì giới thiệu tính năng rời rạc) to my current task",
+    "Validate inputs and checklist for sal-product-demo-tailored-story"
+  ]
+}
